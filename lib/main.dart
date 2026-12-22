@@ -269,12 +269,12 @@ class _Calculate2PageState extends State<Calculate2Page> {
                 child: Column(
                   children: [
                     Text(
-                      '$liter ลิตร / $conversionFactor',
+                      '$liter ลิตร ',
                       style: TextStyle(fontSize: 16, color: Colors.grey.shade700),
                     ),
                     const SizedBox(height: 8),
                     const Text(
-                      'ปริมาตร',
+                      'เท่ากับ',
                       style: TextStyle(fontSize: 16, fontWeight: FontWeight.w500),
                     ),
                     const SizedBox(height: 4),
